@@ -10,7 +10,7 @@ A Python-based data analysis project that explores weather patterns across five 
 - Identify hottest and coldest weather records.
 - Analyze monthly weather trends.
 - Visualize temperature and rainfall patterns.
-- Generate meaningful weather insights.
+- Generate meaningful weather insights.   
 
 ## Dataset
 
